@@ -3,7 +3,7 @@
 
 package:
   name: r-penalized
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bf346aff13c3bf8ca1c30181570e7186728aceb939824a3650b4102e3355d9dc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
